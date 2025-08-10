@@ -1,0 +1,61 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>DarkZeid</title>
+  <script src="https://cdn.tailwindcss.com"></script>
+  <style>
+    body {
+      background-color: #000;
+      background-image: radial-gradient(circle at center, rgba(255,0,0,0.15) 0%, transparent 70%);
+      background-repeat: no-repeat;
+      background-position: center;
+      background-size: cover;
+    }
+    .glow {
+      filter: drop-shadow(0 0 15px rgba(255,0,0,0.8))
+              drop-shadow(0 0 25px rgba(255,0,0,0.5));
+      animation: pulse 2s infinite alternate;
+    }
+    @keyframes pulse {
+      from {
+        filter: drop-shadow(0 0 15px rgba(255,0,0,0.8))
+                drop-shadow(0 0 25px rgba(255,0,0,0.5));
+      }
+      to {
+        filter: drop-shadow(0 0 25px rgba(255,0,0,1))
+                drop-shadow(0 0 40px rgba(255,0,0,0.8));
+      }
+    }
+    .fb-button {
+      background-color: #1877f2;
+      color: white;
+      padding: 12px 30px;
+      font-size: 1.25rem;
+      font-weight: bold;
+      border-radius: 9999px;
+      text-transform: uppercase;
+      letter-spacing: 1px;
+      transition: all 0.3s ease;
+    }
+    .fb-button:hover {
+      background-color: #145db2;
+      transform: scale(1.05);
+      box-shadow: 0 0 20px rgba(24, 119, 242, 0.7);
+    }
+  </style>
+</head>
+<body class="flex flex-col items-center justify-center min-h-screen text-center text-white px-4">
+  
+  <img src="darkzeid-logo.png" alt="DarkZeid Logo" class="w-64 md:w-96 glow mb-6">
+  
+  <h1 class="text-4xl font-bold mb-2">DarkZeid</h1>
+  <p class="text-lg text-gray-300 mb-8">Enter the shadows — Follow us on Facebook</p>
+  
+  <a href="https://www.facebook.com/share/1JSxjwN7hN/" target="_blank" class="fb-button">
+    Follow on Facebook
+  </a>
+
+</body>
+</html>
